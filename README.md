@@ -10,7 +10,7 @@ The website features a clean, premium design with support for **Light/Dark Mode*
 
 ```
 
-[https://kuykimsour.vercel.app/](https://kuykimsour.vercel.app/)
+https://kuykimsour.vercel.app/
 ```
 
 
